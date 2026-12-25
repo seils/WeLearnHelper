@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.bmp
+tmp/
+cleanappdata/
+dist/
+*.exe
